@@ -34,3 +34,11 @@ a { color: var(--honey-edge); }
 }
 nav { display: flex; gap: 18px; flex-wrap: wrap; margin: 16px 0 8px; font-weight: 600; }
 footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--card-edge); }
+
+/* Press kit */
+.facts { border-collapse: collapse; width: 100%; }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--card-edge); }
+.facts th { width: 34%; color: var(--ink2); font-weight: 600; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 12px 0 8px; }
+.shots img { width: 100%; height: auto; border-radius: 14px; border: 1.5px solid var(--card-edge); display: block; }
+@media (max-width: 520px) { .shots { grid-template-columns: repeat(2, 1fr); } }
